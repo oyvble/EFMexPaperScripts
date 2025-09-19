@@ -1,0 +1,14 @@
+IMPORTANT: The expirement IDs in these scripts deviates from how they are indicated in the paper:
+
+Experimentnr 0: Additional experiment (Paper Supplementary)
+Experimentnr 1: Corresponds to experiment 1 in paper
+Experimentnr 2: This experiment was not added as part of the paper.
+Experimentnr 3: Corresponds to experiment 2 in paper
+
+Experimentnr 2 is interesting since it assumes 4p mixtures which also included additional compositions 
+of the mixtures which included 4 family members in the same mixture.
+
+#To re-produce the results in the paper:
+Step 1) Run genAndCalc... to create result files.
+Step 2) Run createPaperFigs... to create result figures.
+
